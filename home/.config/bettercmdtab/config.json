@@ -7,10 +7,12 @@
       "ignore" : "never"
     }
   ],
+  "applicationsOnly" : false,
   "boldSelectedLabel" : true,
   "browserTabPreviews" : false,
+  "browserTabRowLimit" : 2,
   "clickOutsideToDismiss" : false,
-  "expandBrowserTabsAsWindows" : false,
+  "expandBrowserTabsAsWindows" : true,
   "expandTabsAsWindows" : false,
   "experimentalBrowserTabPreviews" : false,
   "experimentalLivePreviews" : true,
@@ -25,7 +27,7 @@
   "mouseHoverSelectionEnabled" : false,
   "nextScopedShortcutID" : 0,
   "previewTitleAlignment" : "center",
-  "revealDelayMs" : 40,
+  "revealDelayMs" : 0,
   "scopedShortcutList" : [
 
   ],
@@ -33,9 +35,10 @@
   "shiftTapStepsBackward" : false,
   "showApplicationNames" : false,
   "showBrowserIconOnTabs" : true,
-  "showWindowlessApps" : false,
+  "showWindowlessApps" : true,
   "showWindowStatusIcons" : true,
   "showWindowTitleLabel" : true,
   "sortOrder" : "mruWindows",
-  "tabDrillEnabled" : false
+  "tabDrillEnabled" : false,
+  "windowDrillEnabled" : false
 }
