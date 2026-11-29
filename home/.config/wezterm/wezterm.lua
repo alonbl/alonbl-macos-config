@@ -15,6 +15,8 @@ config.harfbuzz_features = { 'calt=0', 'liga=0', 'dlig=0' }
 config.selection_word_boundary = " \t\n'\"│`|:,()[]{}<>$"
 config.send_composed_key_when_left_alt_is_pressed = false
 config.send_composed_key_when_right_alt_is_pressed = false
+config.bidi_enabled = true
+config.bidi_direction = "LeftToRight"
 
 -- clipboard-paste-protection = false
 -- (WezTerm has no paste-confirmation prompt, so nothing to disable)
@@ -78,7 +80,7 @@ config.tab_max_width = 60
 -- Cmd+T: open the new tab right after the current one, in the same folder
 config.keys = {
   {
-    key = 't',
+    key = 'phys:T',
     mods = 'CMD',
     action = wezterm.action_callback(function(window, pane)
       local mux_window = window:mux_window()
